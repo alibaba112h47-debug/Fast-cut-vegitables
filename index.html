@@ -1,0 +1,22 @@
+<div id="game-container">
+    <div id="loading-screen" class="overlay">
+        <h1 class="game-title">VEGGIE NINJA</h1>
+        <div class="progress-bar"><div id="progress"></div></div>
+        <p>Preparing Fresh Vegetables...</p>
+    </div>
+
+    <div id="main-menu" class="overlay" style="display: none;">
+        <h1 class="game-title">VEGGIE NINJA</h1>
+        <button id="start-btn" class="game-btn">START GAME</button>
+        <p class="hint">Slow & Steady Wins!</p>
+    </div>
+
+    <div id="game-over" class="overlay" style="display: none;">
+        <h1 class="game-title">GAME OVER</h1>
+        <h2 id="final-score">Score: 0</h2>
+        <button id="restart-btn" class="game-btn">PLAY AGAIN</button>
+    </div>
+
+    <div id="hud">Veggies Cut: <span id="score">0</span></div>
+    <canvas id="gameCanvas"></canvas>
+</div>
